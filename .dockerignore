@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.cache
+nosetests.xml
+coverage.xml
+htmlcov/
+*.egg-info/
+.eggs/
+
+# Environments
+.env
+.env.dev
+.env.prod
+
+# Docker
+docker-compose*.yml
+docker-compose/
+nginx.conf
+
+# IDE and Project
+.git/
+.gitignore
+.github/
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Project files to ignore from image
+debug_*.py
+check_cities.py
+fix_user_notes.py
+README.md
+task.md
+walkthrough.md
+implementation_plan.md

@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+    environment:
+      - ENV=development
+    volumes:
+      - ./ai-codebase:/app
+    ports:
+      - "8000:8000" # Expose directly for easy development testing

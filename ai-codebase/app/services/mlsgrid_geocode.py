@@ -1,3 +1,4 @@
+import os
 import requests
 from typing import Optional, Dict
 
@@ -17,7 +18,7 @@ def geocode_from_mlsgrid(address: str, city: str, state: str, zip_code: str) -> 
     """
     
     BASE_URL = "https://api.mlsgrid.com/v2/Property"
-    ACCESS_TOKEN = "97f05f8b677637436e09f6d4d20f455f3eb8b965"
+    ACCESS_TOKEN = os.getenv("MLSGRID_ACCESS_TOKEN", "97f05f8b677637436e09f6d4d20f455f3eb8b965")
     
     try:
         # Try exact address match first
